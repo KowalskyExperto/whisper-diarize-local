@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+.env/
+ENV/
+
+# Configuration and Secrets
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Project Specific Logs
+logs/
+*.log
+
+# Large audio/video inputs and data outputs
+data/inputs/*.mp3
+data/inputs/*.wav
+data/inputs/*.m4a
+data/inputs/*.ogg
+data/inputs/*.flac
+data/outputs/
+*.json
+*.txt
+
+# IDEs and Tools
+.idea/
+.vscode/
+.antigravity*
+*.swp
+*.swo
+.DS_Store
